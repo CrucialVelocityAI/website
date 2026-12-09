@@ -98,7 +98,7 @@
     if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) { F.email.classList.add('is-invalid'); ok = false; }
     if (!ok) { status.textContent = 'Please add your name and a valid work email.'; return; }
     const body = `Name: ${name}\nEmail: ${email}\nOrganization: ${F.org.value}\nInterest: ${F.interest.value}\n\n${F.message.value}`;
-    const href = `mailto:steve.scarbrough@crucialvelocityai.com?subject=${encodeURIComponent('Briefing request: ' + F.interest.value)}&body=${encodeURIComponent(body)}`;
+    const href = `mailto:info@crucialvelocityai.com?subject=${encodeURIComponent('Briefing request: ' + F.interest.value)}&body=${encodeURIComponent(body)}`;
     status.textContent = 'Thanks. Your email app should open with the request ready to send.';
     window.location.href = href;
   });

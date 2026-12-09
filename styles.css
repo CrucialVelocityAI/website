@@ -273,3 +273,6 @@ p{margin:0}
   .rotator__body{min-height:13rem}
   .hero__ctas .btn{flex:1;justify-content:center}
 }
+.contact__email{margin-top:1.25rem;font-size:var(--text-sm);color:var(--muted)}
+.contact__email a,.footer__legal a{color:var(--text);border-bottom:1px solid rgba(69,236,233,.5);transition:color .2s,border-color .2s}
+.contact__email a:hover,.footer__legal a:hover{color:var(--cyan);border-color:var(--cyan)}
