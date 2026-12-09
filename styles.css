@@ -76,7 +76,7 @@ p{margin:0}
 .eyebrow{display:inline-flex;align-items:center;gap:.6rem;padding:.4rem .9rem;border:1px solid var(--line-2);border-radius:999px;background:rgba(255,255,255,.03);font-family:var(--font-mono);font-size:var(--text-xs);text-transform:uppercase;letter-spacing:.12em;color:var(--muted);backdrop-filter:blur(6px)}
 .dot{width:7px;height:7px;border-radius:50%;background:var(--cyan);box-shadow:0 0 0 0 rgba(69,236,233,.6);animation:pulse 2.4s infinite}
 @keyframes pulse{0%{box-shadow:0 0 0 0 rgba(69,236,233,.55)}70%{box-shadow:0 0 0 9px rgba(69,236,233,0)}100%{box-shadow:0 0 0 0 rgba(69,236,233,0)}}
-.hero__title{font-size:var(--text-hero);margin-top:1.75rem;letter-spacing:-.035em;line-height:1.02;max-width:14ch}
+.hero__title{font-size:var(--text-hero);margin-top:1.75rem;letter-spacing:-.035em;line-height:1.02;max-width:20ch}
 .hero__lede{margin-top:1.5rem;max-width:58ch;color:var(--muted);font-size:var(--text-lg);line-height:1.55}
 .hero__ctas{display:flex;flex-wrap:wrap;justify-content:center;gap:.75rem;margin-top:2.25rem}
 
@@ -204,8 +204,8 @@ p{margin:0}
 /* Missions */
 .missions{position:relative;padding-block:var(--pad);overflow:hidden;isolation:isolate}
 .missions__media{position:absolute;inset:0;z-index:-1}
-.missions__media img{width:100%;height:100%;object-fit:cover;opacity:.55}
-.missions__media::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,var(--bg) 0%,rgba(5,5,10,.55) 30%,rgba(5,5,10,.7) 70%,var(--bg) 100%),linear-gradient(90deg,rgba(5,5,10,.85),rgba(5,5,10,.2) 70%)}
+.missions__media img{width:100%;height:100%;object-fit:cover;opacity:.9}
+.missions__media::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,var(--bg) 0%,rgba(5,5,10,.35) 25%,rgba(5,5,10,.5) 75%,var(--bg) 100%),linear-gradient(90deg,rgba(5,5,10,.75),rgba(5,5,10,.05) 75%)}
 .missions__content{padding-block:clamp(2rem,6vw,5rem)}
 .mission-list{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem}
 .mission{padding:1.75rem;border-radius:var(--radius-lg);border:1px solid var(--line-2);background:rgba(8,8,15,.6);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px)}
@@ -270,6 +270,6 @@ p{margin:0}
 @media (max-width:520px){
   .hero{padding-top:7.5rem}
   .hero__title br{display:none}
-  .rotator__body{min-height:15.5rem}
+  .rotator__body{min-height:13rem}
   .hero__ctas .btn{flex:1;justify-content:center}
 }
